@@ -1,0 +1,42 @@
+{
+  "tests/dashboard/dashboard.spec.ts::adding an item updates the cart badge count": {
+    "title": "adding an item updates the cart badge count",
+    "file": "tests/dashboard/dashboard.spec.ts",
+    "runs": [
+      { "runId": "run-1", "timestamp": "2026-06-20T09:00:00.000Z", "status": "passed", "durationMs": 812 },
+      { "runId": "run-2", "timestamp": "2026-06-21T09:00:00.000Z", "status": "passed", "durationMs": 790 },
+      { "runId": "run-3", "timestamp": "2026-06-22T09:00:00.000Z", "status": "failed", "durationMs": 3021 },
+      { "runId": "run-4", "timestamp": "2026-06-23T09:00:00.000Z", "status": "passed", "durationMs": 805 },
+      { "runId": "run-5", "timestamp": "2026-06-24T09:00:00.000Z", "status": "failed", "durationMs": 3050 },
+      { "runId": "run-6", "timestamp": "2026-06-25T09:00:00.000Z", "status": "passed", "durationMs": 799 },
+      { "runId": "run-7", "timestamp": "2026-06-26T09:00:00.000Z", "status": "passed", "durationMs": 811 },
+      { "runId": "run-8", "timestamp": "2026-06-27T09:00:00.000Z", "status": "failed", "durationMs": 3110 }
+    ]
+  },
+  "tests/login/login.spec.ts::valid credentials log the user in and land on the inventory page": {
+    "title": "valid credentials log the user in and land on the inventory page",
+    "file": "tests/login/login.spec.ts",
+    "runs": [
+      { "runId": "run-1", "timestamp": "2026-06-20T09:00:00.000Z", "status": "passed", "durationMs": 1200 },
+      { "runId": "run-2", "timestamp": "2026-06-21T09:00:00.000Z", "status": "passed", "durationMs": 1180 },
+      { "runId": "run-3", "timestamp": "2026-06-22T09:00:00.000Z", "status": "passed", "durationMs": 1195 },
+      { "runId": "run-4", "timestamp": "2026-06-23T09:00:00.000Z", "status": "passed", "durationMs": 1210 },
+      { "runId": "run-5", "timestamp": "2026-06-24T09:00:00.000Z", "status": "passed", "durationMs": 1188 },
+      { "runId": "run-6", "timestamp": "2026-06-25T09:00:00.000Z", "status": "passed", "durationMs": 1201 },
+      { "runId": "run-7", "timestamp": "2026-06-26T09:00:00.000Z", "status": "passed", "durationMs": 1179 },
+      { "runId": "run-8", "timestamp": "2026-06-27T09:00:00.000Z", "status": "passed", "durationMs": 1190 }
+    ]
+  },
+  "tests/api/users-api.spec.ts::POST /api/users creates a user and echoes submitted fields": {
+    "title": "POST /api/users creates a user and echoes submitted fields",
+    "file": "tests/api/users-api.spec.ts",
+    "runs": [
+      { "runId": "run-1", "timestamp": "2026-06-20T09:00:00.000Z", "status": "passed", "durationMs": 340 },
+      { "runId": "run-2", "timestamp": "2026-06-21T09:00:00.000Z", "status": "failed", "durationMs": 4500 },
+      { "runId": "run-3", "timestamp": "2026-06-22T09:00:00.000Z", "status": "failed", "durationMs": 4200 },
+      { "runId": "run-4", "timestamp": "2026-06-23T09:00:00.000Z", "status": "failed", "durationMs": 4600 },
+      { "runId": "run-5", "timestamp": "2026-06-24T09:00:00.000Z", "status": "failed", "durationMs": 4300 },
+      { "runId": "run-6", "timestamp": "2026-06-25T09:00:00.000Z", "status": "failed", "durationMs": 4450 }
+    ]
+  }
+}

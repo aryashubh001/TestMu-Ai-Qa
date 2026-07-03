@@ -1,0 +1,26 @@
+{
+  "name": "testmu-ai-qa",
+  "version": "1.0.0",
+  "description": "AI-assisted regression testing framework: Playwright + LLM test generation + self-healing locators + flaky test classifier + failure explainer.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login",
+    "test:dashboard": "playwright test tests/dashboard",
+    "test:api": "playwright test tests/api",
+    "generate:tests": "ts-node ai/generateTests.ts",
+    "analyze:flaky": "ts-node ai/flakyClassifier.ts",
+    "explain:failures": "ts-node ai/failureExplainer.ts",
+    "posttest": "npm run analyze:flaky && npm run explain:failures"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}

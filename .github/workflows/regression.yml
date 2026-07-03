@@ -1,0 +1,55 @@
+name: Regression Suite (AI-assisted)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 6 * * *' # nightly, so the flaky classifier accumulates history
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      # Restore the learned state (healed locators + run history) from the
+      # previous run so the agents keep improving instead of resetting.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            data/locators.json
+            data/run-history.json
+          key: ai-qa-state-${{ github.ref }}
+          restore-keys: ai-qa-state-
+
+      - name: Run regression suite
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: npm test
+        continue-on-error: true
+
+      - name: Classify flaky tests
+        run: npm run analyze:flaky
+
+      - name: Explain failures
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: npm run explain:failures
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qa-reports
+          path: |
+            reports/
+            data/quarantine.json
+            data/healing-log.json

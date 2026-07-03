@@ -1,0 +1,10 @@
+[
+  {
+    "key": "dashboard.addBackpackToCart",
+    "description": "the \"Add to cart\" button for the Sauce Labs Backpack product card",
+    "from": "#add-to-cart-sauce-labs-backpack",
+    "to": "button[data-test=\"add-to-cart-sauce-labs-backpack\"]",
+    "timestamp": "2026-06-24T09:03:12.441Z",
+    "testFile": "tests/dashboard/dashboard.spec.ts"
+  }
+]

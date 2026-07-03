@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+reports/html/
+reports/last-run.json
+test-results/
+playwright-report/
+data/locators.json
+data/run-history.json
+data/quarantine.json
+*.log

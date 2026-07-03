@@ -1,0 +1,20 @@
+[
+  {
+    "title": "adding an item updates the cart badge count",
+    "file": "tests/dashboard/dashboard.spec.ts",
+    "flakinessScore": 0.55,
+    "failRate": 0.38,
+    "flipRate": 0.71,
+    "totalRuns": 8,
+    "reason": "Inconsistent outcome across runs (pass/fail flips) -- classic flakiness signature."
+  },
+  {
+    "title": "POST /api/users creates a user and echoes submitted fields",
+    "file": "tests/api/users-api.spec.ts",
+    "flakinessScore": 0.52,
+    "failRate": 0.83,
+    "flipRate": 0.2,
+    "totalRuns": 6,
+    "reason": "Fails often but with some passes -- may be timing-sensitive or environment-dependent."
+  }
+]
