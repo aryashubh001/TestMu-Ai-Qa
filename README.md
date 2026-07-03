@@ -28,7 +28,7 @@ This repo puts an agent on each of the last three, because that's where the actu
 tests/
   login/login.spec.ts        # saucedemo.com — 4 cases: happy path, locked-out, bad creds, empty form
   dashboard/dashboard.spec.ts# saucedemo.com — listing, add/remove cart, sort-by-price
-  api/users-api.spec.ts      # reqres.in — GET list, GET 404, POST, PUT, DELETE
+  api/users-api.spec.ts      # dummyjson.com — GET list, GET 404, POST, PUT, DELETE
 ai/
   llmClient.ts                # shared Anthropic API wrapper
   generateTests.ts            # CLI: draft a new spec file from a live page + LLM
@@ -116,7 +116,7 @@ Reports:
 
 - **Login** (saucedemo.com) — classic auth flow: happy path, locked account, bad creds, empty submit.
 - **Dashboard** (saucedemo.com inventory page) — stateful UI: cart badge, add/remove, sort — good surface for locator churn and self-healing.
-- **REST API** (reqres.in) — pure API layer, runs without a browser, shows the framework isn't UI-only.
+- **REST API** (dummyjson.com) — pure API layer, runs without a browser, shows the framework isn't UI-only.
 
 Both are public, stable demo apps so anyone cloning this repo can run it immediately without test-environment setup.
 
